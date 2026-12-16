@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cerrojo — crypto agility for the post-quantum move</title>
+<meta name="description" content="Find every place your systems use cryptography, protect your traffic with hybrid post-quantum encryption, and stay able to change algorithms again.">
+<style>
+  :root { --ink: #14171c; --muted: #5b6470; --line: #e3e6ea; --accent: #b4532a; --bg: #fbfaf8; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #eceae6; --muted: #a2a8b0; --line: #2a2e35; --accent: #e08a5c; --bg: #121418; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; padding: 5rem 1.5rem 4rem; }
+  .mark { font: 600 0.85rem/1 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); }
+  h1 { font-size: clamp(2rem, 5vw, 2.9rem); line-height: 1.15; margin: 1rem 0 1.25rem; letter-spacing: -0.02em; }
+  .lead { font-size: 1.15rem; color: var(--muted); margin: 0 0 3rem; }
+  ol { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); counter-reset: step; }
+  li { counter-increment: step; padding: 1.4rem 0 1.4rem 3.2rem; border-bottom: 1px solid var(--line); position: relative; }
+  li::before { content: "0" counter(step); position: absolute; left: 0; top: 1.45rem; font: 600 0.9rem ui-monospace, Menlo, monospace; color: var(--accent); }
+  li strong { display: block; margin-bottom: 0.2rem; }
+  li span { color: var(--muted); }
+  footer { margin-top: 3rem; font-size: 0.9rem; color: var(--muted); }
+  a { color: inherit; text-underline-offset: 0.2em; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark">Cerrojo</div>
+  <h1>Crypto agility for the post&#8209;quantum move.</h1>
+  <p class="lead">Quantum computers will break the RSA and elliptic-curve cryptography that protects almost every system today, and data recorded now can be decrypted later. The new algorithms are standard. Moving to them, and staying able to move again, is the hard part.</p>
+  <ol>
+    <li><strong>Find</strong><span>An inventory of every certificate, key, TLS setting and cryptographic library in your systems, and a migration plan ordered by risk and by your deadlines.</span></li>
+    <li><strong>Protect</strong><span>A gateway that speaks hybrid post-quantum TLS in front of your existing services, with no changes to their code.</span></li>
+    <li><strong>Stay agile</strong><span>One central policy for the algorithms, so the next change is a configuration change, not a project.</span></li>
+  </ol>
+  <footer>A venture with <a href="https://hatchup.capital">Hatchup Capital</a>.</footer>
+</main>
+</body>
+</html>
